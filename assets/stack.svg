@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="96" viewBox="0 0 880 96" fill="none">
+  <!-- Row 1 -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="500">
+    <rect x="0.5" y="0.5" width="82" height="34" rx="5.5" fill="#161b22" stroke="#30363d"/>
+    <circle cx="17" cy="17.5" r="4" fill="#61dafb"/>
+    <text x="29" y="21.5" fill="#e6edf3">React</text>
+
+    <rect x="92.5" y="0.5" width="96" height="34" rx="5.5" fill="#161b22" stroke="#30363d"/>
+    <circle cx="109" cy="17.5" r="4" fill="#ffffff"/>
+    <text x="121" y="21.5" fill="#e6edf3">Next.js</text>
+
+    <rect x="198.5" y="0.5" width="118" height="34" rx="5.5" fill="#161b22" stroke="#30363d"/>
+    <circle cx="215" cy="17.5" r="4" fill="#3178c6"/>
+    <text x="227" y="21.5" fill="#e6edf3">TypeScript</text>
+
+    <rect x="326.5" y="0.5" width="132" height="34" rx="5.5" fill="#161b22" stroke="#30363d"/>
+    <circle cx="343" cy="17.5" r="4" fill="#38bdf8"/>
+    <text x="355" y="21.5" fill="#e6edf3">Tailwind CSS</text>
+
+    <rect x="468.5" y="0.5" width="96" height="34" rx="5.5" fill="#161b22" stroke="#30363d"/>
+    <circle cx="485" cy="17.5" r="4" fill="#54c5f8"/>
+    <text x="497" y="21.5" fill="#e6edf3">Flutter</text>
+
+    <rect x="574.5" y="0.5" width="76" height="34" rx="5.5" fill="#161b22" stroke="#30363d"/>
+    <circle cx="591" cy="17.5" r="4" fill="#0175c2"/>
+    <text x="603" y="21.5" fill="#e6edf3">Dart</text>
+
+    <!-- Row 2 -->
+    <rect x="0.5" y="46.5" width="104" height="34" rx="5.5" fill="#161b22" stroke="#30363d"/>
+    <circle cx="17" cy="63.5" r="4" fill="#3ecf8e"/>
+    <text x="29" y="67.5" fill="#e6edf3">Supabase</text>
+
+    <rect x="114.5" y="46.5" width="118" height="34" rx="5.5" fill="#161b22" stroke="#30363d"/>
+    <circle cx="131" cy="63.5" r="4" fill="#4169e1"/>
+    <text x="143" y="67.5" fill="#e6edf3">PostgreSQL</text>
+
+    <rect x="242.5" y="46.5" width="90" height="34" rx="5.5" fill="#161b22" stroke="#30363d"/>
+    <circle cx="259" cy="63.5" r="4" fill="#a371f7"/>
+    <text x="271" y="67.5" fill="#e6edf3">Prisma</text>
+
+    <rect x="342.5" y="46.5" width="104" height="34" rx="5.5" fill="#161b22" stroke="#30363d"/>
+    <circle cx="359" cy="63.5" r="4" fill="#ffca28"/>
+    <text x="371" y="67.5" fill="#e6edf3">Firebase</text>
+
+    <rect x="456.5" y="46.5" width="90" height="34" rx="5.5" fill="#161b22" stroke="#30363d"/>
+    <circle cx="473" cy="63.5" r="4" fill="#2496ed"/>
+    <text x="485" y="67.5" fill="#e6edf3">Docker</text>
+
+    <rect x="556.5" y="46.5" width="146" height="34" rx="5.5" fill="#161b22" stroke="#30363d"/>
+    <circle cx="573" cy="63.5" r="4" fill="#2088ff"/>
+    <text x="585" y="67.5" fill="#e6edf3">GitHub Actions</text>
+  </g>
+</svg>
