@@ -1,31 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="205" viewBox="0 0 880 205" fill="none">
-  <defs>
-    <radialGradient id="heroGlow" cx="92%" cy="8%" r="55%">
-      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#161b22" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="heroClip">
-      <rect width="880" height="205" rx="10"/>
-    </clipPath>
-  </defs>
-  <g clip-path="url(#heroClip)">
-    <rect width="880" height="205" rx="10" fill="#161b22"/>
-    <rect width="880" height="205" rx="10" fill="url(#heroGlow)"/>
-    <rect x="0.5" y="0.5" width="879" height="204" rx="9.5" stroke="#30363d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="188" viewBox="0 0 880 188" fill="none">
+  <rect x="0.5" y="0.5" width="879" height="187" rx="11.5" fill="#141619" stroke="#272b31"/>
 
-    <!-- Status pill -->
-    <rect x="28" y="24" width="268" height="26" rx="13" fill="#3fb950" fill-opacity="0.14" stroke="#3fb950" stroke-opacity="0.4"/>
-    <circle cx="43" cy="37" r="3.5" fill="#3fb950"/>
-    <text x="55" y="41" fill="#3fb950" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="500">Open to Internships &amp; Junior Roles</text>
+  <!-- Top row: quiet availability + location -->
+  <circle cx="28" cy="32" r="3" fill="#3fb950"/>
+  <text x="40" y="36" fill="#9aa0a8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400">Open to internships and junior roles</text>
+  <text x="856" y="36" text-anchor="end" fill="#686e76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="400">Manila, Philippines · CIIT</text>
 
-    <!-- Location / Education -->
-    <text x="852" y="41" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Manila, Philippines · BSCS @ CIIT</text>
+  <!-- Name -->
+  <text x="24" y="84" fill="#f0f0ec" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="-0.4">Daniel Biacan III</text>
 
-    <!-- Name -->
-    <text x="28" y="96" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.5">Daniel Biacan III</text>
-
-    <!-- Bio -->
-    <text x="28" y="132" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">Full-stack web and mobile developer building business tools, marketplaces,</text>
-    <text x="28" y="155" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">and responsive web apps with React, Next.js, Flutter, and Supabase.</text>
-  </g>
+  <!-- Bio -->
+  <text x="24" y="118" fill="#9aa0a8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Full-stack web and mobile developer studying BS Computer Science at CIIT Manila.</text>
+  <text x="24" y="140" fill="#9aa0a8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">I build web and mobile apps with React, Next.js, Flutter, and Supabase.</text>
 </svg>

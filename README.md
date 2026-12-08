@@ -8,7 +8,7 @@
   <a href="mailto:danielbiacaniii@gmail.com"><img src="./assets/btn-email.svg" alt="Email" /></a>
 </p>
 
-### Featured projects
+### Selected projects
 
 <p>
   <a href="https://github.com/deymdaniel/TugTog"><img src="./assets/card-tugtog.svg" alt="TugTog" width="49%" /></a>
@@ -20,12 +20,16 @@
   <a href="https://portfolio-v2-deymdaniels-projects.vercel.app/"><img src="./assets/card-portfolio.svg" alt="portfolio_v2" width="49%" /></a>
 </p>
 
-### Tech stack
+### Stack
 
 <p>
-  <img src="./assets/stack.svg" alt="Tech stack: React, Next.js, TypeScript, Tailwind CSS, Flutter, Dart, Supabase, PostgreSQL, Prisma, Firebase, Docker, GitHub Actions" width="100%" />
+  <img src="./assets/stack.svg" alt="Web and mobile: React, Next.js, TypeScript, Tailwind CSS, Flutter, Dart. Data and tooling: Supabase, PostgreSQL, Prisma, Firebase, Docker, GitHub Actions." width="100%" />
 </p>
 
----
+### Activity
 
-Shipping web and mobile projects in Manila. Also on [Letterboxd](https://boxd.it/6fW5D) and [Spotify](https://open.spotify.com/user/deymdaniel).
+<p>
+  <a href="https://github.com/deymdaniel"><img src="./assets/contributions.svg" alt="GitHub contribution history" width="100%" /></a>
+</p>
+
+Also on [Letterboxd](https://boxd.it/6fW5D) and [Spotify](https://open.spotify.com/user/deymdaniel)
